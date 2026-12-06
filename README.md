@@ -16,8 +16,9 @@ of the day's biggest stories:
    12 people.
 3. China samples asteroid Kamo'oalewa with its Tianwen-2 probe, the
    smallest body ever sampled.
-4. HIV prevention shot reaches Zambia for $40 — generic lenacapavir, a
-   twice-yearly injection that is nearly 100% effective.
+4. Gunmen kill 8 at Pakistan mine, seize hostages — the attack on the
+   Reko Diq mining camp, with hostages including at least two
+   Australians.
 5. US jobs miss sparks market sell-off — November payrolls fell 6,000 and
    an Nvidia-led tech slide dragged markets lower.
 6. MI6 chief warns of catastrophic AI risks at the Doha Forum.

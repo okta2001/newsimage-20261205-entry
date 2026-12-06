@@ -12,9 +12,9 @@
 //      and a dam across the Dnipro river, killing at least 12 people.
 //   3. China's Tianwen-2 probe samples the near-Earth asteroid
 //      Kamo'oalewa (2016 HO3), the smallest body ever sampled.
-//   4. A nurse gives a lenacapavir HIV-prevention injection in a Zambian
-//      clinic — the generic twice-yearly shot arrives at about $40 a
-//      person a year.
+//   4. Armed security forces guard a remote desert mining camp in
+//      Pakistan after gunmen attacked the Reko Diq site, killing eight
+//      people and taking hostages, including at least two Australians.
 //   5. A trader stares at plunging screens after the US November jobs
 //      report missed badly and an Nvidia-led tech sell-off dragged
 //      markets lower.
